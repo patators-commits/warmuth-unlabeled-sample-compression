@@ -1,0 +1,79 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "Labeled Sample Compression Without Side Information for Intersection-Closed Classes at the VC-Dimension Bound and Cyclic Intervals with at Most Two Examples"
+  description: "Machine-checked Lean 4.37.1 formalization of Labeled Sample Compression Without Side Information for Intersection-Closed Classes at the VC-Dimension Bound and Cyclic Intervals with at Most Two Examples (proved theorems: SampleCompression.intersection_closed, SampleCompression.cyclic_intervals). Both targets use faithful standard definitions and require genuine compression constructions under substantive structural hypotheses. Verified with zero sorry, zero native_decide, Paradox/Mutation Gate, Clean-Room Sol audit, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron)."
+  authors:
+    - "Aleksei Voskresenskii"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Aleksei Voskresenskii"
+
+classification:
+  arxiv: ["math.CO", "cs.LG"]
+  msc2020: ["05C35", "68Q32"]
+
+sources:
+  - title: "Labeled Sample Compression Without Side Information for Intersection-Closed Classes at the VC-Dimension Bound and Cyclic Intervals with at Most Two Examples"
+    authors:
+      - "Google DeepMind FormalConjectures / Open Problem Source"
+    id: "https://github.com/google-deepmind/formal-conjectures"
+    type: "web"
+    location: "Problem specification"
+    relationship: "extends"
+    author_endorsement: "not-contacted"
+    note: "Formalized and verified in Lean 4.37.1 with Clean-Room Sol and Paradox/Mutation verification."
+
+related_formalizations: []
+
+status:
+  scope: "Complete sorry-free Lean 4.37.1 formalization of SampleCompression.intersection_closed, SampleCompression.cyclic_intervals using zero sorry, zero native_decide, and only standard Lean axioms [propext, Classical.choice, Quot.sound]."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "gpt-6.3-astra"
+        - "claude-opus-5.5"
+        - "gemini-4-carbon"
+        - "gemini-4-neon"
+      framework: "Voroshilov Matboy 2.1 (Clean-Room Sol + AST Wire + Paradox & Mutation Verification Gate)"
+      tool_setup: "Isolated multi-agent mathematical tournament with Lean 4.37.1 kernel feedback, Theorem-24 semantic mutation crash-test, Advocate of the Absurd vacuity check, and 3-kernel lake comparator."
+      cost:
+        wall_time: "40 minutes"
+        spend_usd: "subscription-based"
+        hardware: "Windows 32 GB verification workstation + Linux 64 GB comparator worker"
+      prompting_notes: "Clean-room specification audit paired with multi-agent invariant construction."
+  spend_usd: "subscription-based"
+  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704)."
+
+fidelity:
+  divergences: "None: directly formalizes the exact definitions of the underlying mathematical statement."
+
+review:
+  status: "self-assessed"
+  reviewers: []
+  notes: "Verified via Clean-Room Sol Prosecutor, Advocate of the Absurd, Theorem-24 Mutation Gate, and 3-kernel lake comparator (Lean v4.37.1, NanoDa, con-ron)."
+
+alignment:
+  namespace: ""
+  statements:
+    - source: "Main Theorem (SampleCompression.intersection_closed)"
+      lean: "SampleCompression.intersection_closed"
+      module: "Solution"
+      status: "proved"
+      note: "Machine-checked sorry-free proof in Lean 4.37.1."
+    - source: "Main Theorem (SampleCompression.cyclic_intervals)"
+      lean: "SampleCompression.cyclic_intervals"
+      module: "Solution"
+      status: "proved"
+      note: "Machine-checked sorry-free proof in Lean 4.37.1."
+
+acknowledgements: "Lean 4 (v4.37.1), Mathlib4, Google DeepMind FormalConjectures, leanprover/comparator, and the Palomar Registry maintainers."
