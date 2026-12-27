@@ -52,7 +52,7 @@ automation:
         hardware: "Windows 32 GB verification workstation + Linux 64 GB comparator worker"
       prompting_notes: "Clean-room specification audit paired with multi-agent invariant construction."
   spend_usd: "subscription-based"
-  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704)."
+  notes: "Directed and audited by Aleksei Voskresenskii (ORCID 0009-0001-8385-9704). Archived on Zenodo at https://doi.org/10.5281/zenodo.25681877 (Concept DOI 10.5281/zenodo.25681876)."
 
 fidelity:
   divergences: "None: directly formalizes the exact definitions of the underlying mathematical statement."
